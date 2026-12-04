@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Zest & Spoon - Recipe Website</title>
+  <!-- Links to your separate CSS file in the same folder -->
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -46,14 +47,14 @@
       <h2>🔥 Top Trending Recipes</h2>
       <div class="grid">
         <div class="card">
-          <div class="card-head" style="background:#06d6a0;">🥑 Avocado Toast</div>
+          <div class="card-head theme-mint">🥑 Avocado Toast</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Bread, avocado, lemon, salt.<br><b>Steps:</b> Toast bread, mash avocado with lemon, and spread on top.</p></details>
           </div>
         </div>
         <div class="card">
-          <div class="card-head" style="background:#ff5e5b;">🥞 Pancake Stack</div>
+          <div class="card-head theme-coral">🥞 Pancake Stack</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Flour, milk, egg, sugar, berries.<br><b>Steps:</b> Mix batter, cook on warm pan 2 mins per side, top with berries.</p></details>
@@ -68,42 +69,42 @@
 
       <div class="grid">
         <div class="card" id="A">
-          <div class="card-head" style="background:#06d6a0;">🥑 Avocado Toast</div>
+          <div class="card-head theme-mint">🥑 Avocado Toast</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Sourdough, ripe avocado, tomatoes.<br><b>Steps:</b> Toast bread, mash avocado, top with sliced tomatoes.</p></details>
           </div>
         </div>
         <div class="card" id="B">
-          <div class="card-head" style="background:#8338ec;">🫐 Berry Smoothie</div>
+          <div class="card-head theme-purple">🫐 Berry Smoothie</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Strawberries, blueberries, banana, yogurt.<br><b>Steps:</b> Blend all ingredients with ice until smooth.</p></details>
           </div>
         </div>
         <div class="card" id="C">
-          <div class="card-head" style="background:#3a86ff;">🌮 Crispy Tacos</div>
+          <div class="card-head theme-blue">🌮 Crispy Tacos</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Tortillas, black beans, corn, cheese, salsa.<br><b>Steps:</b> Warm beans and corn, fill tortillas, top with cheese and salsa.</p></details>
           </div>
         </div>
         <div class="card" id="G">
-          <div class="card-head" style="background:#ff9f1c;">🍝 Garlic Pasta</div>
+          <div class="card-head theme-orange">🍝 Garlic Pasta</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Spaghetti, olive oil, garlic, parmesan.<br><b>Steps:</b> Boil pasta, saute garlic in olive oil, toss together with cheese.</p></details>
           </div>
         </div>
         <div class="card" id="P">
-          <div class="card-head" style="background:#ff5e5b;">🥞 Pancake Stack</div>
+          <div class="card-head theme-coral">🥞 Pancake Stack</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> 1 cup flour, 1 cup milk, 1 egg, syrup.<br><b>Steps:</b> Whisk batter, cook bubbles on skillet, flip and serve warm.</p></details>
           </div>
         </div>
         <div class="card" id="S">
-          <div class="card-head" style="background:#e63946;">🍓 Strawberry Tart</div>
+          <div class="card-head theme-berry">🍓 Strawberry Tart</div>
           <div class="card-body">
             <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
             <details><summary>View Recipe</summary><p><b>Ingredients:</b> Graham crust, vanilla yogurt, fresh strawberries.<br><b>Steps:</b> Spread yogurt in crust, layer sliced berries, chill 20 mins.</p></details>
@@ -115,7 +116,7 @@
     <!-- PAGE 2: ADD RECIPE -->
     <section id="page2" class="page">
       <div class="form-card">
-        <h2 style="color:#ff5e5b; margin-top:0;">✨ Create & Share a Recipe</h2>
+        <h2 class="form-title">✨ Create & Share a Recipe</h2>
         <form action="#posted">
           <label><b>Dish Name</b></label>
           <input type="text" placeholder="e.g., Cheesy Veggie Quesadilla">
@@ -126,7 +127,7 @@
           </select>
 
           <label><b>Card Color Theme</b></label>
-          <p style="margin:6px 0 14px;">
+          <p class="theme-options">
             <label><input type="radio" name="theme" checked> Coral</label> &nbsp;
             <label><input type="radio" name="theme"> Mint</label> &nbsp;
             <label><input type="radio" name="theme"> Blueberry</label>
@@ -146,7 +147,7 @@
 
     <!-- PAGE 3: COOKING TUTORIALS -->
     <section id="page3" class="page">
-      <div class="banner" style="background: linear-gradient(135deg, #8338ec, #3a86ff);">
+      <div class="banner banner-tutorials">
         <h1>🎓 Beginner Cooking Skills</h1>
         <p>New to cooking? Learn these 4 essential kitchen skills to get started!</p>
       </div>
@@ -176,3 +177,4 @@
 
   </main>
 </body>
+</html>
