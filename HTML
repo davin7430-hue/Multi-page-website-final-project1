@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zest & Spoon - Recipe Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Direct sibling radio inputs for 3 pages and 3 zoom levels -->
+  <input type="radio" name="tabs" id="p1" class="state-radio" checked>
+  <input type="radio" name="tabs" id="p2" class="state-radio">
+  <input type="radio" name="tabs" id="p3" class="state-radio">
+
+  <input type="radio" name="zoom" id="z1" class="state-radio" checked>
+  <input type="radio" name="zoom" id="z2" class="state-radio">
+  <input type="radio" name="zoom" id="z3" class="state-radio">
+
+  <!-- Sticky Top Control Bar -->
+  <header class="topbar">
+    <div class="brand">🍳 Zest & Spoon</div>
+    <nav class="nav-group">
+      <label for="p1" class="tab-label">1. Recipes (A-Z)</label>
+      <label for="p2" class="tab-label">2. + Add Recipe</label>
+      <label for="p3" class="tab-label">3. Tutorials</label>
+    </nav>
+    <div class="zoom-group">
+      <span>🔍</span>
+      <label for="z1" class="zoom-label">100%</label>
+      <label for="z2" class="zoom-label">115%</label>
+      <label for="z3" class="zoom-label">130%</label>
+    </div>
+  </header>
+
+  <main class="wrapper">
+
+    <!-- PAGE 1: TRENDING & A-Z RECIPES -->
+    <section id="page1" class="page">
+      <div class="banner">
+        <h1>Share & Cook Tasty Recipes! 🌈</h1>
+        <p>Browse top trending dishes, favorite your picks, or jump from A to Z.</p>
+        <input type="text" class="search-bar" placeholder="Search recipes (e.g., Tacos, Pasta, Berry)...">
+      </div>
+
+      <h2>🔥 Top Trending Recipes</h2>
+      <div class="grid">
+        <div class="card">
+          <div class="card-head" style="background:#06d6a0;">🥑 Avocado Toast</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Bread, avocado, lemon, salt.<br><b>Steps:</b> Toast bread, mash avocado with lemon, and spread on top.</p></details>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-head" style="background:#ff5e5b;">🥞 Pancake Stack</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Flour, milk, egg, sugar, berries.<br><b>Steps:</b> Mix batter, cook on warm pan 2 mins per side, top with berries.</p></details>
+          </div>
+        </div>
+      </div>
+
+      <h2>🔤 All Recipes (A–Z)</h2>
+      <div class="az-bar">
+        <a href="#A">A</a><a href="#B">B</a><a href="#C">C</a><a href="#G">G</a><a href="#P">P</a><a href="#S">S</a>
+      </div>
+
+      <div class="grid">
+        <div class="card" id="A">
+          <div class="card-head" style="background:#06d6a0;">🥑 Avocado Toast</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Sourdough, ripe avocado, tomatoes.<br><b>Steps:</b> Toast bread, mash avocado, top with sliced tomatoes.</p></details>
+          </div>
+        </div>
+        <div class="card" id="B">
+          <div class="card-head" style="background:#8338ec;">🫐 Berry Smoothie</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Strawberries, blueberries, banana, yogurt.<br><b>Steps:</b> Blend all ingredients with ice until smooth.</p></details>
+          </div>
+        </div>
+        <div class="card" id="C">
+          <div class="card-head" style="background:#3a86ff;">🌮 Crispy Tacos</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Tortillas, black beans, corn, cheese, salsa.<br><b>Steps:</b> Warm beans and corn, fill tortillas, top with cheese and salsa.</p></details>
+          </div>
+        </div>
+        <div class="card" id="G">
+          <div class="card-head" style="background:#ff9f1c;">🍝 Garlic Pasta</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Spaghetti, olive oil, garlic, parmesan.<br><b>Steps:</b> Boil pasta, saute garlic in olive oil, toss together with cheese.</p></details>
+          </div>
+        </div>
+        <div class="card" id="P">
+          <div class="card-head" style="background:#ff5e5b;">🥞 Pancake Stack</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> 1 cup flour, 1 cup milk, 1 egg, syrup.<br><b>Steps:</b> Whisk batter, cook bubbles on skillet, flip and serve warm.</p></details>
+          </div>
+        </div>
+        <div class="card" id="S">
+          <div class="card-head" style="background:#e63946;">🍓 Strawberry Tart</div>
+          <div class="card-body">
+            <label class="fav-box"><input type="checkbox"> ❤️ Favorite</label>
+            <details><summary>View Recipe</summary><p><b>Ingredients:</b> Graham crust, vanilla yogurt, fresh strawberries.<br><b>Steps:</b> Spread yogurt in crust, layer sliced berries, chill 20 mins.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 2: ADD RECIPE -->
+    <section id="page2" class="page">
+      <div class="form-card">
+        <h2 style="color:#ff5e5b; margin-top:0;">✨ Create & Share a Recipe</h2>
+        <form action="#posted">
+          <label><b>Dish Name</b></label>
+          <input type="text" placeholder="e.g., Cheesy Veggie Quesadilla">
+
+          <label><b>Category</b></label>
+          <select>
+            <option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Dessert</option>
+          </select>
+
+          <label><b>Card Color Theme</b></label>
+          <p style="margin:6px 0 14px;">
+            <label><input type="radio" name="theme" checked> Coral</label> &nbsp;
+            <label><input type="radio" name="theme"> Mint</label> &nbsp;
+            <label><input type="radio" name="theme"> Blueberry</label>
+          </p>
+
+          <label><b>Ingredients</b></label>
+          <textarea rows="3" placeholder="List your ingredients..."></textarea>
+
+          <label><b>Cooking Steps</b></label>
+          <textarea rows="3" placeholder="Write step-by-step instructions..."></textarea>
+
+          <a href="#posted" class="post-btn">Post Recipe 🚀</a>
+          <div id="posted">🎉 Recipe Posted! Thanks for sharing your dish with Zest & Spoon!</div>
+        </form>
+      </div>
+    </section>
+
+    <!-- PAGE 3: COOKING TUTORIALS -->
+    <section id="page3" class="page">
+      <div class="banner" style="background: linear-gradient(135deg, #8338ec, #3a86ff);">
+        <h1>🎓 Beginner Cooking Skills</h1>
+        <p>New to cooking? Learn these 4 essential kitchen skills to get started!</p>
+      </div>
+      <div class="grid">
+        <div class="tut-card">
+          <h3>🔪 1. Knife Skills</h3>
+          <p>Curl your fingers like a "claw" when holding veggies so the knife blade stays safely away from your fingertips.</p>
+          <label class="learn-box"><input type="checkbox"> Mark Learned ✅</label>
+        </div>
+        <div class="tut-card">
+          <h3>🔥 2. Pan Heat Control</h3>
+          <p>Heat your pan on medium for 1 minute before adding oil. When the oil shimmers, food won't stick!</p>
+          <label class="learn-box"><input type="checkbox"> Mark Learned ✅</label>
+        </div>
+        <div class="tut-card">
+          <h3>🧂 3. Seasoning & Flavor</h3>
+          <p>Add a pinch of salt while cooking, and finish dishes with fresh lemon juice or herbs to make flavors pop.</p>
+          <label class="learn-box"><input type="checkbox"> Mark Learned ✅</label>
+        </div>
+        <div class="tut-card">
+          <h3>🍚 4. Boiling Pasta & Rice</h3>
+          <p>Salt pasta water once boiling. For rice, use 2 cups water per 1 cup rice and keep the lid closed while simmering.</p>
+          <label class="learn-box"><input type="checkbox"> Mark Learned ✅</label>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</body>
