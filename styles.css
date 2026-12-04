@@ -80,6 +80,9 @@ body {
   border-radius: 16px;
   margin-bottom: 18px;
 }
+.banner-tutorials {
+  background: linear-gradient(135deg, #8338ec, #3a86ff);
+}
 .banner h1 { margin: 0 0 6px; }
 .search-bar {
   width: 100%;
@@ -119,6 +122,14 @@ body {
 .card-head { padding: 14px; color: white; font-size: 1.4rem; font-weight: bold; }
 .card-body { padding: 14px; }
 
+/* Card Header Theme Colors */
+.theme-mint { background: #06d6a0; }
+.theme-coral { background: #ff5e5b; }
+.theme-purple { background: #8338ec; }
+.theme-blue { background: #3a86ff; }
+.theme-orange { background: #ff9f1c; }
+.theme-berry { background: #e63946; }
+
 .fav-box {
   display: inline-block;
   background: #fff0f3;
@@ -142,6 +153,8 @@ summary { font-weight: bold; color: #3a86ff; cursor: pointer; }
   max-width: 560px;
   margin: 0 auto;
 }
+.form-title { color: #ff5e5b; margin-top: 0; }
+.theme-options { margin: 6px 0 14px; }
 .form-card input[type="text"], .form-card select, .form-card textarea {
   width: 100%;
   padding: 10px;
